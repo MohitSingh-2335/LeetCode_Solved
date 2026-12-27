@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/1929-concatenation-of-array) |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/3318-find-x-sum-of-all-k-long-subarrays-i) |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0036-valid-sudoku) |
+| [1672-richest-customer-wealth](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/1672-richest-customer-wealth) |
 ## Bracket Sequences
 |  |
 | ------- |
