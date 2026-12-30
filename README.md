@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0380-insert-delete-getrandom-o1) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0326-power-of-three) |
 | [0380-insert-delete-getrandom-o1](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0380-insert-delete-getrandom-o1) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -100,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0380-insert-delete-getrandom-o1) |
 | [0387-first-unique-character-in-a-string](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0387-first-unique-character-in-a-string) |
@@ -120,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0347-top-k-frequent-elements) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Counting
@@ -281,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/MohitSingh-2335/LeetCode_Solved/tree/master/0268-missing-number) |
 ## Backtracking
 |  |
 | ------- |
